@@ -1,6 +1,6 @@
 # Francesco Pandolfini öt rejtjeles levelének új olvasata, 1514–1515 (Archivio di Stato di Firenze, MAP LXXII 307, 309, 310, 311 és 322)
 
-**Szerző:** Kormos Attila (aiasz) · **Változat:** 1.0 · **Dátum:** 2026-12-22
+**Szerző:** Kormos Attila (aiasz) · **Változat:** 1.0 · **Dátum:** 2026-12-22 · **DOI:** https://doi.org/10.5281/zenodo.25509413
 
 **Projektoldal:** a levelek, a háttér és az olvasatok magyarul: https://aiasz.hu/history/ (angolul: https://aiasz.hu/history/en.html).
 
@@ -25,7 +25,7 @@ változat marad. Kéziratkép nincs benne.
 
 Feltüntetés: Attila Kormos (aiasz), https://aiasz.hu/history/
 
-Kormos Attila (2026): *A new reading of five ciphered letters of Francesco Pandolfini, 1514–1515 (Archivio di Stato di Firenze, MAP LXXII 307, 309, 310, 311 and 322)* (1.0 változat). Zenodo. A DOI e kiadás Zenodo-rekordján áll (hivatkozás: https://github.com/aiasz/HDecode-Pandolfini1514).
+Kormos Attila (2026): *A new reading of five ciphered letters of Francesco Pandolfini, 1514–1515 (Archivio di Stato di Firenze, MAP LXXII 307, 309, 310, 311 and 322)* (1.0 változat). Zenodo. https://doi.org/10.5281/zenodo.25509413
 
 ## Licenc
 

@@ -1,6 +1,8 @@
 # A new reading of five ciphered letters of Francesco Pandolfini, 1514–1515 (Archivio di Stato di Firenze, MAP LXXII 307, 309, 310, 311 and 322)
 
-**Author:** Attila Kormos (aiasz) · **Version:** 1.0 · **Date:** 2026-12-22
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25509412.svg)](https://doi.org/10.5281/zenodo.25509412) (all versions; this is version 1.0: https://doi.org/10.5281/zenodo.25509413)
+
+**Author:** Attila Kormos (aiasz) · **Version:** 1.0 · **Date:** 2026-12-22 · **DOI:** https://doi.org/10.5281/zenodo.25509413
 
 **Project page:** the letters, their background and the readings in English: https://aiasz.hu/history/en.html (in Hungarian: https://aiasz.hu/history/).
 
@@ -49,7 +51,7 @@ Python 3.8 or later, standard library only.
 
 Please credit: Attila Kormos (aiasz), https://aiasz.hu/history/
 
-Kormos, Attila (2026). *A new reading of five ciphered letters of Francesco Pandolfini, 1514–1515 (Archivio di Stato di Firenze, MAP LXXII 307, 309, 310, 311 and 322)* (Version 1.0). Zenodo. The DOI is shown on the Zenodo record of this release (linked from https://github.com/aiasz/HDecode-Pandolfini1514).
+Kormos, Attila (2026). *A new reading of five ciphered letters of Francesco Pandolfini, 1514–1515 (Archivio di Stato di Firenze, MAP LXXII 307, 309, 310, 311 and 322)* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25509413
 
 ## Licence
 
