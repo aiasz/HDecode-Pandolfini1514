@@ -1,0 +1,59 @@
+{
+  "upload_type": "dataset",
+  "title": "A new reading of five ciphered letters of Francesco Pandolfini, 1514–1515 (Archivio di Stato di Firenze, MAP LXXII 307, 309, 310, 311 and 322)",
+  "creators": [
+    {
+      "name": "Kormos, Attila"
+    }
+  ],
+  "description": "<p>New transcription, sign values, reading in Italian and English translation of five ciphered letters of Francesco Pandolfini, Florentine envoy at the French court, 1514–1515: Archivio di Stato di Firenze, Mediceo avanti il Principato LXXII, docs 307, 309, 310, 311 and 322. A script (<code>spell.py</code>) checks that the readings follow from the transcription and the values.</p><p>This record keeps, unchanged, the folder <code>kormos_2026-12-20/</code> that Attila Kormos (HDecode) submitted to the Cyphersolver project in <a href=\"https://github.com/dbourdeau/cyphersolver/pull/2947\">pull request #2947</a> (commit 5fead93), as the maintainers asked in <a href=\"https://github.com/dbourdeau/cyphersolver/issues/2902\">issue #2902</a>. It was merged as submitted on 21 December 2026 (git tree 8b788c9b22a8de6aee35dd85929e0b7d2afc9468). Cyphersolver's page of these letters, which credits this folder: <a href=\"https://cyphersolver.com/pandolfini1514.html\">cyphersolver.com/pandolfini1514.html</a>.</p><p><strong>Whose work is what.</strong> The cipher system, key v6 and the base readings are Brice Dudout's; Daniel Bourdeau found the letters. Several sign values were published first by others (Gabbrielli's key no. 120 transcribed by Andrew Aymeloglu, George Lasry, WAINUT); values.tsv names the first publication of every value. New here: the transcriptions, the new values marked HDecode, the readings and the translations. The maintainers asked Brice Dudout to review the reading after the merge (#3014); corrections, if any, are made on Cyphersolver.</p><p><strong>AI assistance.</strong> Attila Kormos directed the work and redrew disputed signs by hand. OpenAI GPT-6.3 Astra made blind transcriptions; Anthropic Claude Opus 5.5 (Claude Code) made the other transcriptions, the decoding, the readings, the translations and spell.py; other tools are named in the folder's README (\"Who did what, and the tools\").</p><p>No image of the manuscripts is included.</p><p>Project page: the letters, their background and the readings in English: <a href=\"https://aiasz.hu/history/en.html\">aiasz.hu/history/en.html</a> (in Hungarian: <a href=\"https://aiasz.hu/history/\">aiasz.hu/history</a>).</p><p>Please credit: Attila Kormos (aiasz), https://aiasz.hu/history/</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0",
+  "language": "eng",
+  "keywords": [
+    "historical cryptology",
+    "cipher",
+    "decipherment",
+    "Francesco Pandolfini",
+    "Florence",
+    "France",
+    "1515",
+    "Archivio di Stato di Firenze",
+    "Mediceo avanti il Principato",
+    "Cyphersolver"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/dbourdeau/cyphersolver/tree/5eebe927fc940ffa66c5ddf7dbd3087f54cf2a7e/targets/pandolfini1514/kormos_2026-12-20",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/dbourdeau/cyphersolver/pull/2947",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/dbourdeau/cyphersolver/issues/2902",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://cyphersolver.com/pandolfini1514.html",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://aiasz.hu/history/en.html",
+      "relation": "isSupplementedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://aiasz.hu/history/",
+      "relation": "isSupplementedBy",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Readings, transcriptions, translations, values and notes CC BY 4.0; spell.py MIT. No manuscript images."
+}

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. Please credit: Attila Kormos (aiasz), https://aiasz.hu/history/"
+type: dataset
+title: "A new reading of five ciphered letters of Francesco Pandolfini, 1514–1515 (Archivio di Stato di Firenze, MAP LXXII 307, 309, 310, 311 and 322)"
+authors:
+  - family-names: Kormos
+    given-names: Attila
+    alias: aiasz
+    website: "https://aiasz.hu/history/"
+version: "1.0"
+date-released: "2026-12-22"
+license: CC-BY-4.0
+repository-code: "https://github.com/aiasz/HDecode-Pandolfini1514"
+url: "https://aiasz.hu/history/"
+abstract: >-
+  New transcription, sign values, reading in Italian and English translation of five ciphered letters of Francesco
+  Pandolfini, 1514-1515 (Archivio di Stato di Firenze, Mediceo avanti il Principato LXXII, docs 307, 309, 310, 311
+  and 322), with a script that checks that the readings follow from the transcription and the values. The folder is
+  byte for byte the one submitted to Cyphersolver in pull request #2947 and merged on 21 December 2026. The cipher
+  system, key v6 and the base readings are Brice Dudout's. Made with the assistance of AI, see the folder's README.
+keywords:
+  - historical cryptology
+  - cipher
+  - Francesco Pandolfini
+  - Florence
+  - France
+  - "1515"
+  - Archivio di Stato di Firenze
+  - Cyphersolver
